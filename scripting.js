@@ -203,9 +203,9 @@ document.addEventListener("keypress", (key_pressed) => {
 })
 
 
-document.addEventListener("mousemove", (m) => {
-    FaceX = m.clientX
-    FaceY = m.clientY
+document.getElementById("main_canv").addEventListener("mousemove", (m) => {
+    FaceX = m.offsetX
+    FaceY = m.offsetY
     FaceY -= 32
     FaceX -= 32
 })
