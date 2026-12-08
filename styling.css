@@ -3,13 +3,10 @@ body
 {
     cursor: none;
     background-color: black;
+     touch-action: none
 }
 
-body. html
-{
-    touch-action: none
 
-}
 
 #main_div
 {
