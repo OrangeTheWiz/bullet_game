@@ -7,8 +7,8 @@ body
 
 body. html
 {
-    touch-action: none;
-    overscroll-behavior: none;
+    /*touch-action: none;/*
+    /*overscroll-behavior: none;/*
     position: fixed;
 }
 
