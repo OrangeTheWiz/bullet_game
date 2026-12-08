@@ -3,6 +3,10 @@ body
 {
     cursor: none;
     background-color: black;
+}
+
+body. html
+{
     touch-action: none;
     overscroll-behavior: none;
     position: fixed;
