@@ -5,6 +5,7 @@ body
     background-color: black;
     touch-action: none;
     overscroll-behavior: none;
+    position: fixed;
 }
 
 #main_div
